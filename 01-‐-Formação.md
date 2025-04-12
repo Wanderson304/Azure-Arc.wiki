@@ -1,6 +1,6 @@
 **Formação**
 
-Associado a [Azure Formação](https://github.com/Wanderson304/Azure-Geral/wiki/0-Forma%C3%A7%C3%A3o) <br>
+Associado a [Formação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/0-Forma%C3%A7%C3%A3o) <br>
 
 [Azure Fundamentals - #29 - Azure ARC](https://www.youtube.com/watch?v=hblUwtiK8zY) <br>
 [Build apps anywhere with Azure Arc](https://www.youtube.com/watch?v=ItZNZYOczWc) <br>
